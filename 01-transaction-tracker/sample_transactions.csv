@@ -1,0 +1,7 @@
+date,description,category,amount,type
+2026-12-01,Monthly salary,Income,950000,income
+2026-12-02,Groceries,Food,48500,expense
+2026-12-04,Internet bill,Utilities,22000,expense
+2026-12-08,Freelance payment,Income,120000,income
+2026-12-10,Transport,Transport,18000,expense
+2026-12-14,Restaurant,Food,27500,expense
